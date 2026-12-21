@@ -5,7 +5,7 @@ Code, configurations and result files for the paper
 > **Does Script Matter? Cross-Script Transfer and a Dual-Encoder Architecture for Sarcasm Detection in Native and Roman Urdu.**
 > Wahab Khan *et al.* (under review).
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25493836.svg)](https://doi.org/10.5281/zenodo.25493836)
 <!-- Replace XXXXXXX with the DOI Zenodo assigns after the first GitHub release. -->
 
 ## Overview
