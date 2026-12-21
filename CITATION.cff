@@ -4,7 +4,7 @@ title: "CrossSarc: Cross-Script Sarcasm Detection in Native and Roman Urdu"
 version: 1.0.0
 date-released: 2026-12-21
 license: MIT
-repository-code: "https://github.com/<your-username>/CrossSarc"
+repository-code: "https://github.com/My-Khan/CrossSarc"
 # doi: 10.5281/zenodo.XXXXXXX   # add after Zenodo assigns the DOI
 authors:
   - family-names: Khan
