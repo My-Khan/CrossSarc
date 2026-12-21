@@ -45,7 +45,7 @@ CrossSarc (seed 42) reaches ROC-AUC 0.9047, the highest of all models. A three-s
 ## Installation
 
 ```bash
-git clone https://github.com/<your-username>/CrossSarc.git
+git clone https://github.com/My-Khan/CrossSarc.git
 cd CrossSarc
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
