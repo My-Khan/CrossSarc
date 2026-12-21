@@ -5,7 +5,7 @@ version: 1.0.0
 date-released: 2026-12-21
 license: MIT
 repository-code: "https://github.com/My-Khan/CrossSarc"
-# doi: 10.5281/zenodo.XXXXXXX   # add after Zenodo assigns the DOI
+ DOI: 10.5281/zenodo.25493836 
 authors:
   - family-names: Khan
     given-names: Wahab
