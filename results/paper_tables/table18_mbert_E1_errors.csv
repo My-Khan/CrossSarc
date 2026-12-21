@@ -1,0 +1,5 @@
+outcome,count,mean_p_sarcastic
+TP,861,0.948
+TN,734,0.032
+FP,240,0.904
+FN,111,0.109

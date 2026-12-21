@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "CrossSarc: Cross-Script Sarcasm Detection in Native and Roman Urdu"
+version: 1.0.0
+date-released: 2026-12-21
+license: MIT
+repository-code: "https://github.com/<your-username>/CrossSarc"
+# doi: 10.5281/zenodo.XXXXXXX   # add after Zenodo assigns the DOI
+authors:
+  - family-names: Khan
+    given-names: Wahab
+    affiliation: "University of Science and Technology Bannu, Pakistan"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+  # Add co-authors here in the same format.
+keywords:
+  - sarcasm detection
+  - Urdu
+  - Roman Urdu
+  - cross-script transfer
+  - low-resource languages
+  - multilingual language models
+abstract: >-
+  Code and results for a study of cross-script transfer in Urdu sarcasm detection.
+  Four multilingual encoders (mBERT, MuRIL, XLM-R, XLM-T) are evaluated on a parallel
+  native/Roman Urdu dataset under in-script, zero-shot cross-script and concatenation
+  conditions, and CrossSarc, a dual-encoder model with bidirectional cross-attention
+  and contrastive/consistency losses, is proposed.

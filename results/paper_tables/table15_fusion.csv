@@ -1,0 +1,5 @@
+model,best_single_script_f1,best_condition,E5_f1,change_pts
+mBERT,0.8307,E1,0.8366,0.59
+MuRIL,0.8481,E1,0.848,-0.01
+XLM-R,0.8477,E1,0.8404,-0.73
+XLM-T,0.8469,E1,0.8464,-0.05
